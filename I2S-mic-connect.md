@@ -3,7 +3,7 @@
 * LRCK → pin 35 (I2S1 WS)<br/>
 * DOUT → pin 38 (I2S1 Data in)<br/>
 * GND → pin 39 (GND)<br/>
-* SEL → pin 6 (GND) for left or pin 17 (+3V VDC) for right<br/>
+* SEL → pin 6 (GND) for **left** | pin 17 (+3V VDC) for **right**<br/>
 
 
 ```bash
