@@ -3,7 +3,8 @@ BCLK → pin 12 (I2S1 Clock)
 LRCK → pin 35 (I2S1 WS)
 DOUT → pin 38 (I2S1 Data in)
 GND → pin 39 (GND)
-SEL → pin 6 (GND)
+SEL → pin 6 (GND) for left
+SEL → pin 17 (+3V VDC) for right
 
 
 ```bash
