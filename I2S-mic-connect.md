@@ -1,10 +1,10 @@
-3V3 → pin 1 (+3V VDC)<br/>
-BCLK → pin 12 (I2S1 Clock)
-LRCK → pin 35 (I2S1 WS)
-DOUT → pin 38 (I2S1 Data in)
-GND → pin 39 (GND)
-SEL → pin 6 (GND) for left
-SEL → pin 17 (+3V VDC) for right
+* 3V3 → pin 1 (+3V VDC)<br/>
+* BCLK → pin 12 (I2S1 Clock)<br/>
+* LRCK → pin 35 (I2S1 WS)<br/>
+* DOUT → pin 38 (I2S1 Data in)<br/>
+* GND → pin 39 (GND)<br/>
+* SEL → pin 6 (GND) for left<br/>
+* SEL → pin 17 (+3V VDC) for right<br/>
 
 
 ```bash
