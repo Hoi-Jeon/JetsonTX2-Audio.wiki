@@ -1,3 +1,11 @@
+3V3 → pin 1 (+3V VDC)
+BCLK → pin 12 (I2S1 Clock)
+LRCK → pin 35 (I2S1 WS)
+DOUT → pin 38 (I2S1 Data in)
+GND → pin 39 (GND)
+SEL → pin 6 (GND)
+
+
 ```bash
 sudo /opt/nvidia/jetson-io/jetson-io.py
 cat /proc/device-tree/nvidia,dtsfilename
