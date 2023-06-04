@@ -1,4 +1,4 @@
-3V3 → pin 1 (+3V VDC)
+3V3 → pin 1 (+3V VDC)<br/>
 BCLK → pin 12 (I2S1 Clock)
 LRCK → pin 35 (I2S1 WS)
 DOUT → pin 38 (I2S1 Data in)
