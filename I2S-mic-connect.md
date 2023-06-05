@@ -6,6 +6,7 @@
 * SEL → pin 6 (GND) for **left** | pin 17 (+3V VDC) for **right**<br/>
 
 
+[Info from NVidia Forum](https://forums.developer.nvidia.com/t/i2s-mic-with-tx2/60879/6)
 ```bash
 # Set up GPIO pinout
 sudo /opt/nvidia/jetson-io/jetson-io.py
