@@ -23,6 +23,8 @@ sudo grep "dap1\|dap4" /sys/kernel/debug/tegra_pinctrl_reg
 ```
 
 # Single USB microphone
+
+[NVidia Forum: Reading data from USB mic](https://forums.developer.nvidia.com/t/reading-data-from-usb-microphone-in-c-c/79322/2) <br/>
 ```bash
 arecord -l
 #card 2: M [Plantronics Blackwire C220 M], device 0: USB Audio [USB Audio]
