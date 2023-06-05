@@ -1,12 +1,10 @@
 # Single I2S microphone
-
 * 3V3 → pin 1 (+3V VDC)<br/>
 * BCLK → pin 12 (I2S1 Clock)<br/>
 * LRCK → pin 35 (I2S1 WS)<br/>
 * DOUT → pin 38 (I2S1 Data in)<br/>
 * GND → pin 39 (GND)<br/>
 * SEL → pin 6 (GND) for **left** | pin 17 (+3V VDC) for **right**<br/>
-
 
 [NVidia Forum: I2S mic with tx2]( https://forums.developer.nvidia.com/t/i2s-mic-with-tx2/60879/1) <br/>
 ```bash
@@ -22,9 +20,16 @@ arecord -D hw:tegrasndt186ref,0 -r 48000 -f S32_LE -c 1 -d 10 cap.wav
 amixer -c tegrasndt186ref sset "ADMAIF1 Mux" "I2S1"
 # [Not must] Pull up check 
 sudo grep "dap1\|dap4" /sys/kernel/debug/tegra_pinctrl_reg
-
 ```
 
+# Single USB microphone
+```bash
+arecord -l
+#card 2: M [Plantronics Blackwire C220 M], device 0: USB Audio [USB Audio]
+#  Subdevices: 0/1
+#  Subdevice #0: subdevice #0
+arecord -D hw:2,0 -c2 -d 10 -r 44100 -f S16_LE a.wav
+```
 # Multiple I2S microphones
 [NVidia Forum: I2S mic with tx2]( https://forums.developer.nvidia.com/t/i2s-mic-with-tx2/60879/36) <br/>
 With regard to the Adafruit SPH0645LM4H, I believe that you can only connect upto 2 of these mics per I2S interface. This is because each mic has a ‘SEL’ pin that indicates if the mic output on the low or high half of the I2S frame. See the datasheet for more details [0]. So to support 4 of these mics with TX2 you would need to use multiple I2S interfaces. Note there are a total of 6 I2S interfaces available on the TX2 module and on the **TX2 devkit 4 of the 6 are accessible**.
