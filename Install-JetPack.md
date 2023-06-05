@@ -1,5 +1,6 @@
 
 <How to install jetpack>
+
 1. Download and install NVIDIA SDK Manager on the Linux host computer. </br>
 
 2. Connect your developer kit to the Linux host computer, with USB between Host and Target. </br>
