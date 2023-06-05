@@ -26,7 +26,7 @@ sudo grep "dap1\|dap4" /sys/kernel/debug/tegra_pinctrl_reg
 ```
 
 # Multiple I2S microphones
-[NVidia Forum: I2S mic with tx2]( https://forums.developer.nvidia.com/t/i2s-mic-with-tx2/60879/36)
+[NVidia Forum: I2S mic with tx2]( https://forums.developer.nvidia.com/t/i2s-mic-with-tx2/60879/36) <br/>
 With regard to the Adafruit SPH0645LM4H, I believe that you can only connect upto 2 of these mics per I2S interface. This is because each mic has a ‘SEL’ pin that indicates if the mic output on the low or high half of the I2S frame. See the datasheet for more details [0]. So to support 4 of these mics with TX2 you would need to use multiple I2S interfaces. Note there are a total of 6 I2S interfaces available on the TX2 module and on the **TX2 devkit 4 of the 6 are accessible**.
 
 Alternatively **the I2S interface on Jetson can support upto 16 channels in TDM mode**. So it could be possible to interface a microphone array to Jetson. For example, something like the Seeed ReSpeaker 4-Mic Array [1].
