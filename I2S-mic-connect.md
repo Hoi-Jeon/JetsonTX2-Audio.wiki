@@ -32,5 +32,5 @@ With regard to the Adafruit SPH0645LM4H, I believe that you can only connect upt
 
 Alternatively the I2S interface on Jetson can support upto 16 channels in TDM mode. So it could be possible to interface a microphone array to Jetson. For example, something like the Seeed ReSpeaker 4-Mic Array [1].
 
-[0] [https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF 8](https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF)</br>
+[0] [https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF 8](https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF)<br/>
 [1] [ReSpeaker 4-Mic Array for Raspberry Pi - Seeed Wiki 9](http://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi)
