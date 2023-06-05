@@ -18,7 +18,7 @@ arecord -D hw:tegrasndt186ref,0 -r 48000 -f S32_LE -c 1 -d 10 cap.wav
 
 # [Not must] Select the card to cocntrol
 amixer -c tegrasndt186ref sset "ADMAIF1 Mux" "I2S1"
-# [Not must] Pull up check 
+# [Not must] check the current pinmux configuration 
 sudo grep "dap1\|dap4" /sys/kernel/debug/tegra_pinctrl_reg
 ```
 
