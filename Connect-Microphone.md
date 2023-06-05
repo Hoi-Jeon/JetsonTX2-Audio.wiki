@@ -41,6 +41,6 @@ Alternatively **the I2S interface on Jetson can support upto 16 channels in TDM 
 [0] [https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF 8](https://cdn-shop.adafruit.com/product-files/3421/i2S+Datasheet.PDF)<br/>
 [1] [ReSpeaker 4-Mic Array for Raspberry Pi - Seeed Wiki 9](http://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi)
 
-
+***
 [NVidia Forum: Use more than one I2S port in TDM mode](https://forums.developer.nvidia.com/t/use-more-than-one-i2s-port-in-tdm-mode/128148) <br/>
 
