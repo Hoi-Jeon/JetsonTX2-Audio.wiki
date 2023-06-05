@@ -1,6 +1,3 @@
-# Setting up VNC
-[Link](https://developer.nvidia.com/embedded/learn/tutorials/vnc-setup)
-
 # Launch Nsight
 Necessary to change the short cut under in /usr/share/applications directory 
 
