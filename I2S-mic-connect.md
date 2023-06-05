@@ -12,13 +12,13 @@
 sudo /opt/nvidia/jetson-io/jetson-io.py
 # Get the name of device from dts
 cat /proc/device-tree/nvidia,dtsfilename
-# Select the card to cocntrol
-amixer -c tegrasndt186ref sset "ADMAIF1 Mux" "I2S1"
 # Start the record with 48kHz, 32 bit little-endian, 1 channel for 10 seconds
 arecord -D hw:tegrasndt186ref,0 -r 48000 -f S32_LE -c 1 -d 10 cap.wav
 
 
-# Not Must: Pull up check 
+# [No must] Select the card to cocntrol
+amixer -c tegrasndt186ref sset "ADMAIF1 Mux" "I2S1"
+# [No must] Pull up check 
 sudo grep "dap1\|dap4" /sys/kernel/debug/tegra_pinctrl_reg
 
 ```
