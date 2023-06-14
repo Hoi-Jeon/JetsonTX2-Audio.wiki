@@ -1,4 +1,4 @@
-[CUDA example on TX2](https://developer.nvidia.com/blog/cuda-jetson-nvidia-nsight-eclipse-edition/)
+[CUDA example on TX2](https://developer.nvidia.com/blog/cuda-jetson-nvidia-nsight-eclipse-edition/)<br/>
 *Some explanations in the link are out-of-dated
 
 1. Update paths to the toolkit install location as follows based on the CUDA Toolkit version installed:
