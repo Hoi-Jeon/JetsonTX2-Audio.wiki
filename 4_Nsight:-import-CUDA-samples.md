@@ -16,9 +16,9 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64:$LD_LIBRARY_PATH
 7. Set the right workspace and tool-kit location on the target
 8. Right click on the project and navigate to Properties->Build->Settings->Tool Settings->NVCC Linker->Libraries and edit and enter the “Library search path(-L)” to point to **linux/aarch64**, instead of **linux/x86_64**. This will resolve the libGLEW library dependencies. Also remove the entry for GLU if present since that library is unused (only for Nsight v6.5).
 9. Click on the Miscellaneous tab and add a new -Xlinker option "**-unresolved-symbols=ignore-in-shared-libs**". Also select the option “Link with OpenGL libraries” if present.
-> **ignore-in-shared-libs** - Report unresolved symbols that come from regular object files, but ignore them if they come from shared libraries. This can be useful when creating a dynamic binary and it is known that all the shared libraries that it should be referencing are included on the linker’s command line.
 * "${cuda_samples_dir:/HelloWorld}/common/lib/linux/aarch64"
 * -unresolved-symbols=ignore-in-shared-libs
+> **ignore-in-shared-libs** - Report unresolved symbols that come from regular object files, but ignore them if they come from shared libraries. This can be useful when creating a dynamic binary and it is known that all the shared libraries that it should be referencing are included on the linker’s command line.
 10. The Example application relies on data files that reside in the **data/ subfolder** of the application, which you will need to copy to the target system.
 11. Run Configuration > "Upload local executables"
 
