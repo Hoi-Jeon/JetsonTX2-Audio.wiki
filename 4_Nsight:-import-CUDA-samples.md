@@ -20,7 +20,19 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64:$LD_LIBRARY_PATH
 * -unresolved-symbols=ignore-in-shared-libs
 > **ignore-in-shared-libs** - Report unresolved symbols that come from regular object files, but ignore them if they come from shared libraries. This can be useful when creating a dynamic binary and it is known that all the shared libraries that it should be referencing are included on the linker’s command line.
 10. The Example application relies on data files that reside in the **data/ subfolder** of the application, which you will need to copy to the target system.
-11. Run Configuration > "Upload local executables"
+11. Copy so files for the first run, which can be different for other examples
+```bash
+sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libglut.so.3  /usr/aarch64-linux-gnu/lib
+sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/tegra/libGL.so.1 /usr/aarch64-linux-gnu/lib
+sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libX11.so.6 /usr/aarch64-linux-gnu/lib
+sudo scp  ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libGLU.so.1  /usr/aarch64-linux-gnu/lib
+sudo ln -s /usr/aarch64-linux-gnu/lib/libglut.so.3 /usr/aarch64-linux-gnu/lib/libglut.so
+sudo ln -s /usr/aarch64-linux-gnu/lib/libGL.so.1 /usr/aarch64-linux-gnu/lib/libGL.so
+sudo ln -s /usr/aarch64-linux-gnu/lib/libX11.so.6 /usr/aarch64-linux-gnu/lib/libX11.so
+sudo ln -s /usr/aarch64-linux-gnu/lib/libGLU.so.1 /usr/aarch64-linux-gnu/lib/libGLU.so
+```
+
+12.Run Configuration > "Upload local executables"
 
 > In case of "DISPLAY" env. variable issue
 ```C++
