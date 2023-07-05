@@ -23,7 +23,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64:$LD_LIBRARY_PATH
 11. Copy so files for the first run, which can be different for other examples
 ```bash
 sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libglut.so.3  /usr/aarch64-linux-gnu/lib
-sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/tegra/libGL.so.1 /usr/aarch64-linux-gnu/lib
+sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libGL.so.1 /usr/aarch64-linux-gnu/lib
 sudo scp ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libX11.so.6 /usr/aarch64-linux-gnu/lib
 sudo scp  ubuntu@your.ip.address:/usr/lib/aarch64-linux-gnu/libGLU.so.1  /usr/aarch64-linux-gnu/lib
 sudo ln -s /usr/aarch64-linux-gnu/lib/libglut.so.3 /usr/aarch64-linux-gnu/lib/libglut.so
